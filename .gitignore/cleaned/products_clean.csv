@@ -1,0 +1,21 @@
+product_id,product_name,category,price,stock_quantity
+1,Samsung Galaxy S21,Electronics,45999.0,150
+2,Nike Running Shoes,Fashion,3499.0,80
+3,Apple MacBook Pro,Electronics,2999.0,45
+4,Levi's Jeans,Fashion,2999.0,120
+5,Sony Headphones,Electronics,1999.0,200
+6,Organic Almonds,Groceries,899.0,0
+7,HP Laptop,Electronics,52999.0,60
+8,Adidas T-Shirt,Fashion,1299.0,150
+9,Basmati Rice 5kg,Groceries,650.0,300
+10,OnePlus Nord,Electronics,2999.0,95
+11,Puma Sneakers,Fashion,4599.0,70
+12,Dell Monitor 24inch,Electronics,12999.0,40
+13,Woodland Shoes,Fashion,5499.0,55
+14,iPhone 13,Electronics,69999.0,80
+15,Organic Honey 500g,Groceries,450.0,200
+16,Samsung TV 43inch,Electronics,32999.0,35
+17,H&M Shirt,Fashion,2999.0,90
+18,Masoor Dal 1kg,Groceries,120.0,500
+19,Boat Earbuds,Electronics,1499.0,250
+20,Reebok Trackpants,Fashion,1899.0,110

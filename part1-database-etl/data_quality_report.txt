@@ -1,0 +1,20 @@
+DATA QUALITY REPORT
+===================
+
+File: customers_raw.csv
+  Records processed: 26
+  Duplicates removed: 1
+  Missing values handled: 0
+  Records loaded: 25
+
+File: products_raw.csv
+  Records processed: 20
+  Duplicates removed: 0
+  Missing values handled: 0
+  Records loaded: 20
+
+File: sales_raw.csv
+  Records processed: 41
+  Duplicates removed: 1
+  Missing values handled: 0
+  Records loaded: 40
